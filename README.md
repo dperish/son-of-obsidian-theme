@@ -2,16 +2,17 @@
 
 An Omarchy dark theme adapted from the Son of Obsidian editor palette.
 
-Install this directory as `~/.config/omarchy/themes/son-of-obsidian`, then
-activate it with:
+Install and activate from Omarchy:
 
 ```sh
-omarchy theme set son-of-obsidian
+omarchy theme install https://github.com/dperish/son-of-obsidian-theme
 ```
 
-The palette draws on [Son of Obsidian](https://github.com/rprouse/theme-obsidian).
-Included landscape images are from Wallhaven:
+The palette is adapted from [Son of Obsidian](https://github.com/rprouse/theme-obsidian).
+The `backgrounds/1-obsidian-cave.jpg` wallpaper was artfully slopped out for this theme.
 
-- [Basalt columns](https://wallhaven.cc/w/45e9y7)
-- [Volcanic glow](https://wallhaven.cc/w/6qzl1l)
-- [Volcanic storm](https://wallhaven.cc/w/422pz6)
+## Licensing
+
+- Project code and theme files: 0BSD, see [LICENSE](./LICENSE).
+- Obsidian Cave wallpaper: CC0 1.0, see [LICENSE-ARTWORK](./LICENSE-ARTWORK).
+- Adapted palette: the upstream MIT notice is preserved in [LICENSE-MIT](./LICENSE-MIT).
