@@ -11,6 +11,8 @@ omarchy theme install https://github.com/dperish/son-of-obsidian-theme
 The palette is adapted from [Son of Obsidian](https://github.com/rprouse/theme-obsidian).
 The `backgrounds/1-obsidian-cave.jpg` wallpaper was artfully slopped out for this theme.
 
+![Son of Obsidian desktop preview](preview.webp)
+
 ## Licensing
 
 - Project code and theme files: 0BSD, see [LICENSE](./LICENSE).
